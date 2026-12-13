@@ -76,14 +76,15 @@ and structural biological data to investigate complex biological questions.
 
 ## 📂 Bioinformatics Portfolio
 
-This portfolio focuses on general-purpose computational biology
-workflows and reproducible scientific analysis.
+A collection of reproducible Python workflows for biological data
+analysis, supported by synthetic datasets, automated tests and
+example visualizations.
 
-| Project | Description |
+| Repository | Description |
 |---|---|
-| 🧬 Cancer Transcriptomics | Matched gene expression analysis and statistical comparisons |
-| 🧪 Computational Proteomics | Protein abundance analysis and missing-value assessment |
-| ⚛️ Molecular Dynamics Analysis | RMSD, radius of gyration and replicate-level analysis |
+| 🧬 [Cancer Transcriptomics](https://github.com/Rudyboi98/Cancer-Transcriptomics) | Paired gene expression analysis, statistical testing and visualization |
+| 🧪 [Proteomics](https://github.com/Rudyboi98/Proteomics) | Quantitative protein abundance analysis and missing-value assessment |
+| ⚛️ [Molecular Dynamics Analysis](https://github.com/Rudyboi98/Molecular-Dynamics-Analysis) | RMSD, radius of gyration and replicate-level comparisons |
 
 ---
 
